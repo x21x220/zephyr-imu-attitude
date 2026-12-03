@@ -1,0 +1,11 @@
+mainmenu "IMU attitude"
+
+source "Kconfig.zephyr"
+
+config APP_MOCK_IMU
+	bool "Simulate an IMU roll maneuver"
+	default n
+
+config APP_TEST_FUSION_STALL
+	bool "Inject two Fusion stalls for the simulator test"
+	depends on APP_MOCK_IMU

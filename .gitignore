@@ -1,0 +1,8 @@
+/build/
+/build-*/
+/firmware/
+.venv/
+__pycache__/
+*.py[cod]
+*.csv
+!/nucleo-imu-demo.csv
